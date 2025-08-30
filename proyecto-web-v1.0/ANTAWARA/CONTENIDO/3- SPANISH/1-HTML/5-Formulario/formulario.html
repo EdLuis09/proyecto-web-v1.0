@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Consulta Disponibilidad - Casa Hostal Antawara</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <section id="formulario-disponibilidad">
+    <h1>Consulta Disponibilidad</h1>
+    <!-- Fechas de llegada y salida -->
+    <form action="#" method="post">
+      <label for="fecha-llegada">Fecha de llegada*</label>
+      <input type="date" id="fecha-llegada" name="fecha_llegada" required />
+      <label for="fecha-salida">Fecha de salida*</label>
+      <input type="date" id="fecha-salida" name="fecha_salida" required />
+      <!-- Datos del huésped -->
+      <label for="nombres">Nombres*</label>
+      <input type="text" id="nombres" name="nombres" required />
+      <label for="apellidos">Apellidos*</label>
+      <input type="text" id="apellidos" name="apellidos" required />
+      <label for="tipo-id">Tipo de identificación*</label>
+      <select id="tipo-id" name="tipo_id" required>
+        <option value="">Seleccione</option>
+        <option value="CC">Cédula de Ciudadanía</option>
+        <option value="CE">Cédula de Extranjería</option>
+        <option value="PA">Pasaporte</option>
+        <option value="TI">Tarjeta de Identidad</option>
+        <option value="Otro">Otro</option>
+      </select>
+      <label for="numero-id">Número de Identificación*</label>
+      <input type="text" id="numero-id" name="numero_id" required />
+      <label for="nacionalidad">Nacionalidad*</label>
+      <select id="nacionalidad" name="nacionalidad" required>
+        <option value="">Seleccione país</option>
+        <!-- Lista de países parcial (puedes luego integrar todos con JS o copiar un listado completo) -->
+        <option value="Colombia">Colombia</option>
+        <option value="Venezuela">Venezuela</option>
+        <option value="Chile">Chile</option>
+        <option value="Argentina">Argentina</option>
+        <option value="México">México</option>
+        <option value="España">España</option>
+        <option value="Otro">Otro</option>
+      </select>
+      <label for="correo">Correo electrónico*</label>
+      <input type="email" id="correo" name="correo" required />
+      <label for="telefono">Teléfono / WhatsApp*</label>
+      <input type="tel" id="telefono" name="telefono" required />
+      <label for="direccion">Dirección</label>
+      <input type="text" id="direccion" name="direccion" />
+      <!-- Habitación -->
+      <label for="habitacion">Habitación*</label>
+      <input type="text" id="habitacion" name="habitacion" value="(auto-detectar habitación aquí)" readonly required />
+      <label for="cambiar-habitacion">Cambiar Habitación</label>
+      <select id="cambiar-habitacion" name="cambiar_habitacion">
+        <option value="">Seleccione otra habitación</option>
+        <option value="Girasol">Girasol - 2 Personas</option>
+        <option value="Cayena">Cayena - 3 Personas</option>
+        <option value="Malva">Malva - 2 Personas</option>
+        <option value="Amaranta">Amaranta - 4 Personas</option>
+        <option value="Orquídea">Orquídea - 5 Personas</option>
+      </select>
+      <label for="num-personas">Número de personas*</label>
+      <select id="num-personas" name="num_personas" required>
+        <option value="">Seleccione</option>
+        <option value="1">1 persona</option>
+        <option value="2">2 personas</option>
+        <!-- Opcionalmente más según habitación -->
+      </select>
+      <label for="mensaje">Mensaje / Petición Especial</label>
+      <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+      <button type="submit">Enviar Consulta</button>
+    </form>
+  </section>
+  <!-- Footer de normas y políticas -->
+  <footer id="footer-formulario">
+    <h2>Normas y políticas de cancelación</h2>
+    <p>Por favor lee nuestras políticas antes de confirmar tu reserva. Aplican condiciones para cambios, cancelaciones y reembolsos.</p>
+    <div class="documentos-legales">
+      <a href="docs/politica-privacidad.pdf" target="_blank">Política de Privacidad</a> |
+      <a href="docs/politica-cancelacion.pdf" target="_blank">Política de Cancelación</a> |
+      <a href="docs/terminos-condiciones.pdf" target="_blank">Términos y Condiciones</a> |
+      <a href="docs/reglamento-casa.pdf" target="_blank">Reglamento de la Casa</a>
+    </div>
+    <p>&copy; 2025 Casa Hostal Antawara</p>
+  </footer>
+</body>
+</html>

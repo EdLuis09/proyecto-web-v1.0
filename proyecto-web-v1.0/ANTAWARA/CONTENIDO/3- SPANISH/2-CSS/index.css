@@ -1,0 +1,18 @@
+/* ====== Fuente por defecto ====== */
+body {
+  font-family: 'Quicksand', sans-serif;
+  background-color: #e7b485;
+  margin: 0;
+  padding: 0;
+}
+
+/* ====== Títulos ====== */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Merriweather', serif;
+}
+
+/* ====== Menú de navegación ====== */
+nav ul li, nav a {
+  font-family: 'Lato', sans-serif;
+}
+
